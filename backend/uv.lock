@@ -649,7 +649,7 @@ wheels = [
 
 [[package]]
 name = "climate-ref"
-version = "0.20.2"
+version = "0.21.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "alembic" },
@@ -670,9 +670,9 @@ dependencies = [
     { name = "typer" },
     { name = "xarray" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b5/ec/740b6eddc52244a1bf0d02cbe21f0eb59268fe3182dcd1cf686b57773b31/climate_ref-0.20.2.tar.gz", hash = "sha256:d269d4cdf43c1a01de1e69ea31e4c0883c0d738ec929e0906df264b234d667c9", size = 651525, upload-time = "2026-10-27T04:55:54.532Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/87/51/a8560bd9162249ea95741ffc7b755418535f268a837bff2f8490bba8df53/climate_ref-0.21.0.tar.gz", hash = "sha256:cebefea30935b5b0af3c56d44aa98c08e25ccd5ef99fcc0f644d5c32f50c8742", size = 647846, upload-time = "2026-12-07T13:43:15.092Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f0/d8/03703c698d2953c0a6c07b4849879257040da6dac60d28506088e5b3c8b6/climate_ref-0.20.2-py3-none-any.whl", hash = "sha256:dea3269c6a9d14c57c06b9891a0d077e8ddc8e84da1f2d72a164bfd5698bf137", size = 406528, upload-time = "2026-10-27T04:55:46.716Z" },
+    { url = "https://files.pythonhosted.org/packages/fc/44/476404d3ffd4b9f688462e73d7034a6d0851f0df39b555084df519f4f11a/climate_ref-0.21.0-py3-none-any.whl", hash = "sha256:a067b1d3b0f4157c241b98c976c42eaaf7875f2371dd70a2c19610b80bd7c24f", size = 409588, upload-time = "2026-12-07T13:43:07.882Z" },
 ]
 
 [package.optional-dependencies]
@@ -4149,7 +4149,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "climate-ref", extras = ["aft-providers", "postgres"], specifier = ">=0.20.2,<0.21" },
+    { name = "climate-ref", extras = ["aft-providers", "postgres"], specifier = ">=0.21,<0.22" },
     { name = "cr-service", extras = ["tracing"], specifier = ">=0.6.0" },
     { name = "fastapi", extras = ["standard"], specifier = ">=0.162.0,<1.0.0" },
     { name = "fastapi-sqlalchemy-monitor", specifier = ">=1.1.3" },
